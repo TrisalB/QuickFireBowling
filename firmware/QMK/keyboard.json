@@ -1,0 +1,26 @@
+{
+    "keyboard_name": "Trisal Pad",
+    "manufacturer": "Trisal",
+    "maintainer": "trisal",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x0003",
+        "device_version": "1.0.0"
+    },
+    "matrix_pins": {
+        "direct": [
+            ["GP3", "GP4", "GP2"]
+        ]
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"matrix": [0, 0], "x": 0, "y": 0},
+                {"matrix": [0, 1], "x": 1, "y": 0},
+                {"matrix": [0, 2], "x": 2, "y": 0}
+            ]
+        }
+    }
+}
