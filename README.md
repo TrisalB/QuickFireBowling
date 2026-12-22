@@ -53,77 +53,87 @@ Supports: None
 # BOM
 
 ## 3D Printed Parts
+# Bill of materials
 
-| Part | Qty | Cost | Description | Material |
-|---|---|---|---|---|
-| Main Vehicle Motor Plate | 1 | $0 (self-sourced) | Holds the motors and the feed tube | PETG |
-| Secondary Motor Plate | 1 | $0 (self-sourced) | Connects the main plate to the stand | PETG |
-| Flywheel Discs | 2 | $0 (self-sourced) | Flywheel centers; bolt to the motor hubs | PETG |
-| Feeder Clamps | 2 | $0 (self-sourced) | Hold the feed chute in place | PLA |
-| MacroPad Case | 1 | $0 (self-sourced) | Holds the electronics | PLA |
+**Total: $237.53** before tax and shipping. Costs are for the full quantity in each row.
+
+| Section | Cost |
+|---|---:|
+| 3D printed parts | $0.00 |
+| Electronics | $71.21 |
+| Flywheels and drivetrain | $80.03 |
+| Frame and structure | $36.47 |
+| Fasteners | $49.82 |
+| Consumables and tools | $0.00 |
+| **Total** | **$237.53** |
+
+## 3D printed parts
+
+| Part | Qty | Cost | Description | Material | Source |
+|---|---:|---:|---|---|---|
+| Main Vehicle Motor Plate | 1 | $0.00 | Holds the motors and the feed tube | PETG | Self-sourced |
+| Secondary Motor Plate | 1 | $0.00 | Connects the main plate to the stand | PETG | Self-sourced |
+| Flywheel Discs | 2 | $0.00 | Flywheel centers; bolt to the motor hubs | PETG | Self-sourced |
+| Feeder Clamps | 2 | $0.00 | Hold the feed chute in place | PLA | Self-sourced |
+| MacroPad Case | 1 | $0.00 | Holds the electronics | PLA | Self-sourced |
+| Keycaps | 3 | $0.00 | Keycaps for the macropad | PLA | Self-sourced |
 
 ## Electronics
 
-| Part | Qty | Cost | Description | Material | Link |
-|---|---|---|---|---|---|
-| PCB | 1 | $10.00 | Holds the keycaps that change speed | PCB | JLCPCB |
+| Part | Qty | Cost | Description | Material | Source |
+|---|---:|---:|---|---|---|
 | Seeed XIAO RP2040 | 1 | $9.99 | Microcontroller; runs the speed-control code | N/A | [Amazon](https://www.amazon.com/dp/B09NNVNW7M) |
 | Motor Driver | 2 | $15.00 | Connects motors to the microcontroller | N/A | [Adafruit](https://www.adafruit.com/product/3190) |
 | DC Motors, RS-555 | 2 | $25.74 | Spin the flywheels at high speed | N/A | [Amazon](https://www.amazon.com/dp/B0FFGTKPDG) |
-| Battery Pack w/ Charger | 1 | $28.99 | 12V pack powering both motors | Lithium-ion | [Steady Garage](https://www.steadygarage.com/products/talentcell-rechargeable-12v-lithium-ion-battery-pack-3000mah-usb) |
-| Battery Connector, XT60 | 1 | $2.50 | Connects battery to motor wiring | Nylon, gold-plated pins | [SparkFun](https://www.sparkfun.com/xt60-connectors-male-female-pair.html) |
-| Wires (Red and Black) | 1 | $14.69 | Run from battery to controller and motors | Insulated wire | [eBay](https://www.ebay.com/itm/186675275892) |
-| Cherry MX Keycaps | 3 | $1.05 | Keycaps for the macropad | Cherry MX | [SparkFun](https://www.sparkfun.com/cherry-mx-keycap-r2-opaque-black.html) |
+| 12V 5A Wall Adapter | 1 | $12.49 | Powers both motors; has a screw terminal plug | N/A | [eBay](https://www.ebay.com/itm/377154191102) |
+| Wire (Red and Black) | 1 | $7.99 | Runs from adapter to controller and motors | Insulated copper | [GigaParts](https://www.gigaparts.com/bonded-red-black-wire-18awg-25ft.html) |
 
-## Flywheels and Drivetrain
+## Flywheels and drivetrain
 
-| Part | Qty | Cost | Description | Material | Link |
-|---|---|---|---|---|---|
+| Part | Qty | Cost | Description | Material | Source |
+|---|---:|---:|---|---|---|
 | Flywheel Rings | 2 | $35.46 | Outer rim of the flywheels, cut from one piece of pipe | PVC pipe | [eBay](https://www.ebay.com/itm/800427569928) |
 | Flywheel Grip / Rubber | 2 | $22.62 | Rubber strip around the flywheel that grips the ball | Neoprene rubber | [Volition](https://www.govolition.com/product/V1-920100917) |
 | Motor Shaft Coupler Hubs | 2 | $11.98 | Attach the flywheels to the motor shafts | Zinc-plated steel | [goBILDA](https://www.gobilda.com/1314-series-steel-set-screw-hub-1-8-bore/) |
 | Contact Cement | 1 | $9.97 | Glues rubber grip to the flywheels | Adhesive | [Walmart](https://www.walmart.com/ip/DAP-Weldwood-Contact-Cement-3-oz-Clear-Neoprene-Rubber-Adhesive/20370938) |
 
-## Frame and Structure
+## Frame and structure
 
-| Part | Qty | Cost | Description | Material | Link |
-|---|---|---|---|---|---|
+| Part | Qty | Cost | Description | Material | Source |
+|---|---:|---:|---|---|---|
 | Feed Tube | 1 | $11.51 | Guides the ball into the flywheels | PVC pipe | [Home Depot](https://www.homedepot.com/p/IPEX-3-in-x-24-in-PVC-Sch-40-Pipe-2203/202300524) |
-| Pivot Pipe (¾ in.) | 1 | $3.16 | Joins the two motor plates; lets the launcher tilt | PVC pipe | [Home Depot](https://www.homedepot.com/p/IPEX-3-4-in-x-2-ft-PVC-DWV-Schedule-40-Pipe-022411/334678321) |
+| Pivot Pipe (3/4 in.) | 1 | $3.16 | Joins the two motor plates; lets the launcher tilt | PVC pipe | [Home Depot](https://www.homedepot.com/p/IPEX-3-4-in-x-2-ft-PVC-DWV-Schedule-40-Pipe-022411/334678321) |
 | Center Post (1 in.) | 1 | $5.38 | Vertical post holding the launcher on the legs | PVC pipe | [Home Depot](https://www.homedepot.com/p/IPEX-1-in-x-24-in-Rigid-PVC-Schedule-40-Pipe-22412/202300506) |
-| Legs | 4 | $13.36 | Tripod style, 1245 mm long, 35 mm wide, 19 mm thick; 2 boards per leg | Softwood | [Home Depot](https://www.homedepot.com/p/1-in-x-2-in-x-8-ft-Furring-Strip-Board-160954/100009348) |
-| Leg Saddles | 4 | $5.96 | Blocks at top of legs, sitting against the center post | Softwood | [Home Depot](https://www.homedepot.com/p/2-in-x-2-in-x-8-ft-Furring-Strip-Board-165360/202076422) |
-| Hose Clamps | 2 | $6.76 | Hold legs to center post (check tightness) | Stainless steel | [Home Depot](https://www.homedepot.com/p/Everbilt-3-4-in-Stainless-Steel-Hose-Clamp-6756595/202309381) |
+| Legs | 4 | $6.68 | 1245 mm long, 35 mm wide, 19 mm thick; 1 board per leg | Softwood | [Home Depot](https://www.homedepot.com/p/1-in-x-2-in-x-8-ft-Furring-Strip-Board-160954/100009348) |
+| Leg Saddles | 4 | $2.98 | Blocks at top of legs, all cut from 1 board | Softwood | [Home Depot](https://www.homedepot.com/p/2-in-x-2-in-x-8-ft-Furring-Strip-Board-165360/202076422) |
+| Hose Clamps | 2 | $6.76 | Hold legs to center post | Stainless steel | [Home Depot](https://www.homedepot.com/p/Everbilt-3-4-in-Stainless-Steel-Hose-Clamp-6756595/202309381) |
 
 ## Fasteners
 
-| Part | Qty | Cost | Description | Material | Link |
-|---|---|---|---|---|---|
-| M4 x 20 Screws | 8 | $9.24 | Connect flywheel discs to the hubs | Stainless steel | [Home Depot](https://www.homedepot.com/p/Hillman-M4-0-7-x-20-mm-Internal-Hex-Socket-Cap-Head-Cap-Screws-10-Pack-45331/204801238) |
-| M4 x 60 Screws | 8 | $9.99 | Connect motor clamps to main plate | Steel | [Lowe's](https://www.lowes.com/pd/Unique-Bargains-a16042000ux0582-M4-x-60mm-25mm-Long-Partially-Threaded-Cap-Head-Hex-Socket-Screws-Bolts-Fasteners-5pcs-Pack-of-5/5022982438) |
-| M4 x 35 Screws | 4 | $9.61 | Connect tube straps to main plate | Steel | [Home Depot](https://www.homedepot.com/p/Hillman-M4-0-7-x-35-mm-Internal-Hex-Socket-Cap-Head-Cap-Screws-10-Pack-45334/204801223) |
+| Part | Qty | Cost | Description | Material | Source |
+|---|---:|---:|---|---|---|
+| M4 x 20 Screws | 8 | $3.18 | Connect flywheel discs to the hubs | Alloy steel | [Fastener Express](https://www.fastener-express.com/metric-socket-head-cap-screws-alloy-steel.aspx) |
+| M4 x 60 Screws | 8 | $6.74 | Connect motor clamps to main plate | Alloy steel | [Fastener Express](https://www.fastener-express.com/m4-x-7-x-60mm-socket-head-cap-screws-alloy-qty-10.aspx) |
+| M4 x 35 Screws | 4 | $3.75 | Connect tube straps to main plate | Alloy steel | [Fastener Express](https://www.fastener-express.com/m4-x-7-x-35mm-socket-head-cap-screws-alloy-qty-20.aspx) |
 | M4 Lock Nuts | 12 | $5.85 | For clamp and strap screws | Stainless steel | [Home Depot](https://www.homedepot.com/p/Everbilt-M4-0-7-Stainless-Steel-Lock-Nut-4-Pieces-837171/321071795) |
 | M4 Washers | 32 | $4.96 | For all M4 screws | Stainless steel | [Home Depot](https://www.homedepot.com/p/Hillman-Stainless-Steel-Metric-Flat-Washer-M4-Screw-Size-4118/204801237) |
-| M6 x 80 Screws | 1 | $3.27 | Clamps secondary plate to pivot pipe | Steel | [Home Depot](https://www.homedepot.com/p/Everbilt-M6-1-0x80mm-Stainless-Steel-Flat-Head-Phillips-Drive-Machine-Screw-1-Piece-864318/323370164) |
+| M6 x 80 Screw | 1 | $3.75 | Clamps secondary plate to pivot pipe | Steel | [Home Depot](https://www.homedepot.com/p/Everbilt-M6-1-0-x-80-mm-Internal-Hex-Plain-Metric-Socket-Head-Cap-Screw-2-Piece-per-Bag-845058/204834740) |
 | M6 x 50 Screws | 2 | $8.80 | Pivot hole and curved slot | Stainless steel | [Home Depot](https://www.homedepot.com/p/Hillman-M6-1-00-x-50-mm-Internal-Hex-Socket-Cap-Head-Cap-Screws-5-Pack-45343/204794763) |
 | M6 Lock Nuts | 3 | $2.97 | For M6 screws | Stainless steel | [Home Depot](https://www.homedepot.com/p/Everbilt-M6-1-0-Stainless-Steel-Lock-Nut-4-Pieces-837191/321071849) |
 | M6 Washers | 5 | $6.00 | For M6 screws | Zinc-plated steel | [Home Depot](https://www.homedepot.com/p/M6-Zinc-Plated-Flat-Washers-4-Piece-803548/204276430) |
-| M2.5 x 50 Screws | 4 | $13.38 | Connect speed keypad through secondary plate | Stainless steel | [Amazon](https://www.amazon.com/dp/B07MQQR7M6) |
-| M2.5 Lock Nuts | 4 | $1.64 | For speed keypad screws | Stainless steel | [Bambu Lab](https://us.store.bambulab.com/products/m2-5-stainless-steel-hex-nut) |
 | M2.5 x 20 Screws and Nuts | 4 sets | $2.25 | Close the speed controller housing (comes in a kit) | Steel | [eBay](https://www.ebay.com/itm/296517118311) |
 | Wood Screws (#8 x 1-1/4 in.) | 4 | $1.57 | Fix the pivot pipe | Zinc-plated steel | [Home Depot](https://www.homedepot.com/p/Everbilt-8-x-1-1-4-in-Phillips-Oval-Head-Zinc-Plated-Wood-Screw-4-Pack-808301/204587449) |
 
-## Consumables and Tools
+## Consumables and tools
 
-| Part | Qty | Cost | Description | Material | Link |
-|---|---|---|---|---|---|
-| Wood Filler | 1 | $3.50 | Smooths wood before painting | Wood filler | [Home Depot](https://www.homedepot.com/p/Elmer-s-4-oz-Carpenter-s-Wood-Filler-155876/311643947) |
-| Masking Tape | 1 | $2.98 | Wraps the motors for a snug fit | Masking tape | [Home Depot](https://www.homedepot.com/p/3M-Scotch-0-94-in-x-60-1-Yds-Multi-Surface-Contractor-Grade-Tan-Masking-Tape-1-Roll-2020-24AP/100207133) |
-| Electrical Tape | 1 | $0 (self-sourced) | Covers wire joints and tightens the pivot pipes | Electrical tape | N/A |
-| Soldering Iron | 1 | $12.99 | Solders the PCB keycap switches | N/A | [Amazon](https://www.amazon.com/dp/B087767KNW) |
-| Tennis Ball | 1 | $0 (self-sourced) | The ball | Rubber, felt | N/A |
+| Part | Qty | Cost | Description | Material | Source |
+|---|---:|---:|---|---|---|
+| Zip Ties | 4 | $0.00 | Hold the speed keypad to the secondary plate | Nylon | Self-sourced |
+| Electrical Tape | 1 | $0.00 | Covers wire joints; gives motors and pivot pipes a snug fit | Electrical tape | Self-sourced |
+| Soldering Iron | 1 | $0.00 | Solders the switches and wires | N/A | Borrowed |
+| Tennis Ball | 1 | $0.00 | The ball | Rubber, felt | Self-sourced |
 
-**Total: $333.12 before tax**
+Total $237.53 before tax and shipping.
 
 # Credits
 - Used Hack Club's uplink guide on macropad to make the speedpad
