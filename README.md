@@ -23,9 +23,6 @@ Everything fits together with M3x16mm screws Made in Onshape
 <img width="670" height="1368" alt="image" src="https://github.com/user-attachments/assets/11d0f08a-5064-451c-b9e7-22abe77e5cdb" />
 To make it, I first had to learn KiCad, where I made this:
 
-# Firmware
-The firmware for this was written in KMK
-
 And now, time for the final product:
 
 #Final Product
@@ -137,7 +134,7 @@ Total $237.53 before tax and shipping.
 
 # Credits
 - Used Hack Club's uplink guide on macropad to make the speedpad
-- Used Claude to format BOM as a github table
+- Used Claude to reformat BOM as a github table
 
 # Hazard
 motors were attached to parts while they were unpowered, and we kept safe distance from them when spinning.
