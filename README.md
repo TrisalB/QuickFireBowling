@@ -95,5 +95,5 @@ Supports: None
 - Used Claude to reformat BOM as a github table
 
 # Hazard
-motors were attached to parts while they were unpowered, and we kept safe distance from them when spinning.
+motors were attached to parts while they were unpowered, and we will keep a safe distance from them when spinning.
 Batteries are always unplugged in order to stop the machine/let it rest after use.
