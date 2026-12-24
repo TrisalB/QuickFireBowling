@@ -61,38 +61,39 @@ Supports: None
 | Motor Driver | 2 | $7.50 | $15.00 | Grant | [Adafruit](https://www.adafruit.com/product/3190) |
 | DC Motors, RS-555 | 2 | $12.87 | $25.74 | Grant | [Amazon](https://www.amazon.com/dp/B0FFGTKPDG) |
 | 12V 5A Wall Adapter | 1 | $12.49 | $12.49 | Grant | [eBay](https://www.ebay.com/itm/377154191102) |
-| Wire (Red and Black) | 1 | $7.99 | $7.99 | Grant | [GigaParts](https://www.gigaparts.com/bonded-red-black-wire-18awg-25ft.html) |
+| Wire (Red and Black) | 1 | $14.95 | $14.95 | Grant | [eBay](https://www.ebay.com/itm/960179660218) |
 | Flywheel Rings | 1 | $28.94 | $28.94 | Grant | [eBay](https://www.ebay.com/itm/800427569928) |
-| Flywheel Grip / Rubber | 1 | $19.49 | $19.49 | Grant | [eBay](https://www.ebay.com/itm/147628866260) |
+| Flywheel Grip / Rubber | 2 | $3.25 | $6.50 | Grant | [Home Depot](https://www.homedepot.com/p/Rubber-Cal-50A-Durometer-Neoprene-Sheet-1-8-in-Thick-x-2-in-Width-x-36-in-Length-Smooth-Finish-Black-Rubber-Sheet-0-5-sq-ft-30-005-125-002-036/314459352) |
 | Motor Shaft Coupler Hubs | 2 | $5.99 | $11.98 | Grant | [goBILDA](https://www.gobilda.com/1314-series-steel-set-screw-hub-1-8-bore/) |
-| Contact Cement | 1 | $9.97 | $9.97 | Grant | [Walmart](https://www.walmart.com/ip/DAP-Weldwood-Contact-Cement-3-oz-Clear-Neoprene-Rubber-Adhesive/20370938) |
-| Feed Tube | 1 | $11.51 | $11.51 | Grant | [Home Depot](https://www.homedepot.com/p/IPEX-3-in-x-24-in-PVC-Sch-40-Pipe-2203/202300524) |
+| Contact Cement | 1 | $10.95 | $10.95 | Grant | [eBay](https://www.ebay.com/itm/354188370200) |
+| Feed Tube | 1 | $6.98 | $6.98 | Grant | [Home Depot](https://www.homedepot.com/p/IPEX-3-in-x-24-in-PVC-Sch-40-Pipe-2203/202300524) |
 | Pivot Pipe (3/4 in.) | 1 | $3.24 | $3.24 | Grant | [Home Depot](https://www.homedepot.com/p/IPEX-3-4-in-x-2-ft-PVC-DWV-Schedule-40-Pipe-022411/334678321) |
-| Center Post (1 in.) | 1 | $5.38 | $5.38 | Grant | [Home Depot](https://www.homedepot.com/p/IPEX-1-in-x-24-in-Rigid-PVC-Schedule-40-Pipe-22412/202300506) |
+| Center Post (1 in.) | 1 | $4.26 | $4.26 | Grant | [Home Depot](https://www.homedepot.com/p/IPEX-1-in-x-24-in-Rigid-PVC-Schedule-40-Pipe-22412/202300506) |
 | Legs | 4 | $1.67 | $6.68 | Grant | [Home Depot](https://www.homedepot.com/p/1-in-x-2-in-x-8-ft-Furring-Strip-Board-160954/100009348) |
 | Leg Saddles | 1 | $2.98 | $2.98 | Grant | [Home Depot](https://www.homedepot.com/p/2-in-x-2-in-x-8-ft-Furring-Strip-Board-165360/202076422) |
 | Hose Clamps | 2 | $3.38 | $6.76 | Grant | [Home Depot](https://www.homedepot.com/p/Everbilt-3-4-in-Stainless-Steel-Hose-Clamp-6756595/202309381) |
 | M4 x 20 Screws | 1 | $3.18 | $3.18 | Grant | [Fastener Express](https://www.fastener-express.com/m4-x-7-x-20mm-socket-head-cap-screws-alloy-qty-20.aspx) |
 | M4 x 60 Screws | 1 | $6.74 | $6.74 | Grant | [Fastener Express](https://www.fastener-express.com/m4-x-7-x-60mm-socket-head-cap-screws-alloy-qty-10.aspx) |
 | M4 x 35 Screws | 1 | $3.75 | $3.75 | Grant | [Fastener Express](https://www.fastener-express.com/m4-x-7-x-35mm-socket-head-cap-screws-alloy-qty-20.aspx) |
-| M4 Lock Nuts | 3 | $1.95 | $5.85 | Grant | [Home Depot](https://www.homedepot.com/p/Everbilt-M4-0-7-Stainless-Steel-Lock-Nut-4-Pieces-837171/321071795) |
-| M4 Washers | 1 | $4.96 | $4.96 | Grant | [Home Depot](https://www.homedepot.com/p/Hillman-Stainless-Steel-Metric-Flat-Washer-M4-Screw-Size-4118/204801237) |
-| M6 x 80 Screw | 1 | $2.97 | $2.97 | Grant | [Home Depot](https://www.homedepot.com/s/836881) |
+| M4 Lock Nuts | 1 | $2.54 | $2.54 | Grant | [Fastener Express](https://www.fastener-express.com/m4-x-7mm-lock-nuts-plated-qty-20.aspx) |
+| M4 Washers | 1 | $1.78 | $1.78 | Grant | [Fastener Express](https://www.fastener-express.com/4mm-metric-flat-washers-plated-qty-50.aspx) |
+| M6 x 80 Screw | 1 | $1.25 | $1.25 | Grant | [Home Depot](https://www.homedepot.com/s/836881) |
 | M6 x 50 Screws | 1 | $8.80 | $8.80 | Grant | [Home Depot](https://www.homedepot.com/p/Hillman-M6-1-00-x-50-mm-Internal-Hex-Socket-Cap-Head-Cap-Screws-5-Pack-45343/204794763) |
-| M6 Lock Nuts | 1 | $2.97 | $2.97 | Grant | [Home Depot](https://www.homedepot.com/p/Everbilt-M6-1-0-Stainless-Steel-Lock-Nut-4-Pieces-837191/321071849) |
-| M6 Washers | 2 | $3.00 | $6.00 | Grant | [Home Depot](https://www.homedepot.com/p/M6-Zinc-Plated-Flat-Washers-4-Piece-803548/204276430) |
+| M6 Lock Nuts | 1 | $1.25 | $1.25 | Grant | [Home Depot](https://www.homedepot.com/p/Everbilt-M6-1-0-Stainless-Steel-Lock-Nut-4-Pieces-837191/321071849) |
+| M6 Washers | 1 | $2.17 | $2.17 | Grant | [Fastener Express](https://www.fastener-express.com/6mm-metric-flat-washers-plated-qty-50.aspx) |
 | M2.5 x 20 Screws and Nuts | 1 | $2.25 | $2.25 | Already own | [eBay](https://www.ebay.com/itm/296517118311) |
 | Wood Screws (#8 x 1-1/4 in.) | 1 | $1.57 | $1.57 | Grant | [Home Depot](https://www.homedepot.com/s/829781) |
 | Zip Ties | 4 | $0.00 | $0.00 | Paying myself | Self-sourced |
 | Electrical Tape | 1 | $0.00 | $0.00 | Paying myself | Self-sourced |
 | Soldering Iron | 1 | $0.00 | $0.00 | Paying myself | Borrowed |
 | Tennis Ball | 1 | $0.00 | $0.00 | Paying myself | Self-sourced |
-| Shipping: Walmart | 1 | $6.99 | $6.99 | Grant | Walmart |
 | Shipping: Fastener Express | 1 | $8.95 | $8.95 | Grant | Fastener Express |
 | Shipping: goBILDA | 1 | $8.41 | $8.41 | Grant | goBILDA |
 | Sales tax: goBILDA | 1 | $1.81 | $1.81 | Grant | goBILDA |
-| **Total** | | | **$253.34** | | |
-| **Grant total** | | | **$251.09** | | |
+| Shipping: Adafruit | 1 | $6.42 | $6.42 | Grant | Adafruit |
+| Sales tax: Adafruit | 1 | $1.90 | $1.90 | Grant | Adafruit |
+| **Total** | | | **$230.21** | | |
+| **Grant total** | | | **$227.96** | | |
 
 # Credits
 - Used Hack Club's uplink guide on macropad to make the speedpad
