@@ -18,6 +18,16 @@ This is the pad: BowlingPad
 <img width="1856" height="1312" alt="image" src="https://github.com/user-attachments/assets/3253b651-9724-4ca5-8464-379aa9051aa6" />
 Everything fits together with M3x16mm screws Made in Onshape
 
+# Firmware
+The firmware for the Seeed XIAO RP2040 is written in C++ (Arduino) and compiled into a single `.uf2` binary located in the `firmware/` folder (`QuickFireBowling.ino.uf2`).
+
+### How to Flash the Binary
+1. Download `QuickFireBowling.ino.uf2` from the `firmware/` directory (or the latest Release).
+2. Hold down the **BOOT** button on the Seeed XIAO RP2040 while plugging it into your computer via USB-C.
+3. Release the **BOOT** button. The board will mount as a USB mass storage drive named **`RPI-RP2`**.
+4. Drag and drop `QuickFireBowling.ino.uf2` directly onto the **`RPI-RP2`** drive.
+5. The board will automatically eject itself and reboot running the QuickFire Bowling Machine firmware.
+
 # KiCad
 <img width="856" height="556" alt="image" src="https://github.com/user-attachments/assets/fba1ed36-474e-4f14-8646-06bf5c6e58c8" />
 <img width="670" height="1368" alt="image" src="https://github.com/user-attachments/assets/11d0f08a-5064-451c-b9e7-22abe77e5cdb" />
@@ -25,7 +35,7 @@ To make it, I first had to learn KiCad, where I made this:
 
 And now, time for the final product:
 
-#Final Product
+# Final Product
 
 <img width="933" height="1450" alt="image" src="https://github.com/user-attachments/assets/57abee31-b818-42a8-be2c-b635e3f2645c" />
 
