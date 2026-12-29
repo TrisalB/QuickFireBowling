@@ -1,42 +1,36 @@
-// Quick Fire Bowling Machine firmware
-// Board: Seeed XIAO RP2040 (Arduino C++)
-//
-// Hold a key to spin the wheels. Let go to stop.
+//keys
+const int key1 = D10;
+const int key2 = D9;
+const int key3 = D8;
 
-// Keys (each one connects its pin to GND when pressed)
-const int KEY1 = D10;  // slower
-const int KEY2 = D9;   // angled in
-const int KEY3 = D8;   // angled out
+//motors
+const int left = D0;
+const int right = D2;
 
-// Motors (these pins go to IN1 on each motor driver, IN2 goes to GND)
-const int LEFT_MOTOR = D0;
-const int RIGHT_MOTOR = D2;
-
-// Set the wheel speeds, from 0 (stopped) to 100 (full speed)
+//wheel speed setter
 void setSpeed(int leftPercent, int rightPercent) {
-  analogWrite(LEFT_MOTOR, leftPercent);
-  analogWrite(RIGHT_MOTOR, rightPercent);
+  analogWrite(left, leftPercent);
+  analogWrite(right, rightPercent);
 }
 
 void setup() {
-  // An untouched key reads HIGH. A held key reads LOW.
-  pinMode(KEY1, INPUT_PULLUP);
-  pinMode(KEY2, INPUT_PULLUP);
-  pinMode(KEY3, INPUT_PULLUP);
+  pinMode(key1, INPUT_PULLUP);
+  pinMode(key2, INPUT_PULLUP);
+  pinMode(key3, INPUT_PULLUP);
 
-  analogWriteFreq(20000);  // 20 kHz, too high to hear
-  analogWriteRange(100);   // lets us use 0 to 100 for speed
-  setSpeed(0, 0);          // start with both wheels stopped
+  analogWriteFreq(20000);
+  analogWriteRange(100);  // speeds go 0 to 100
+  setSpeed(0, 0);
 }
 
 void loop() {
-  if (digitalRead(KEY1) == LOW) {
+  if (digitalRead(key1) == LOW) {
     setSpeed(45, 45);  // slower
-  } else if (digitalRead(KEY2) == LOW) {
+  } else if (digitalRead(key2) == LOW) {
     setSpeed(70, 55);  // angled in
-  } else if (digitalRead(KEY3) == LOW) {
+  } else if (digitalRead(key3) == LOW) {
     setSpeed(55, 70);  // angled out
   } else {
-    setSpeed(0, 0);    // no key held, so stop
+    setSpeed(0, 0);  // stop
   }
 }
